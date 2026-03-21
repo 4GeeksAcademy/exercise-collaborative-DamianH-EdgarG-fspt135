@@ -1,44 +1,224 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Choose a website</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    </head>
-    <body>
-        <div class="container">
-            <h1 class="mb-5">GIT & Bootstrap Collaborative Project</h1>
-            <div class="row">
-                <div class="col-sm-4 bg-dark text-center">
-                    <a href="./website/designs/thumb.jpg"><img style="max-height: 400px;" class="img-responsive" src="website/designs/thumb.jpg"></img></a>
-                </div>
-                <div class="col-sm">
-                    <h2>One Page Wonder - Start Bootstrap Template</h2>
-                    <a class="btn btn-primary" href="./website/">Live Version</a>
-                    <a class="btn btn-warning" href="./website/designs/thumb.jpg">How it Should Look</a>
-                    <a class="btn btn-danger" href="./website/designs/guide.jpg">See the Guide</a>
 
-                    <div>
-                        <h2>Tips:</h2>
-                        <p>Copy and tweak components from <a href="https://getbootstrap.com/" target="_blank" >getbootstrap.com</a>.</p>
-                        <p>If you are looking at an example from <a href="https://getbootstrap.com/docs/5.1/examples/" target="_blank">https://getbootstrap.com/docs/5.1/examples/</a>, you can use the inspector (right mouse click to open this panel up) and then select the section you want in the "Elements" tab. Then go to copy, and copy element to quickly add to your project.</p>
-                        <p>To push changes to the website, remember this sequence:</p>
-                            <ul>
-                                <li>git add .</li>
-                                <li>git commit -m "what you modified"</li>
-                                <li>git push</li>
-                            </ul>
-                            <p>To see changes from teammates:</p>
-                                <ul>
-                                    <li>git pull</li>
-                                </ul>
-                                <p>To customize elements, use the style.css file located in assets/css.</p>
+<head>
+    <title>Equipo DH EG</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .hero-section {
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/d/d2/Abqdowntown.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            margin-bottom: 4rem;
+        }
+
+        .hero-title {
+            display: inline-block;
+            background: white;
+            font-weight: bold;
+            font-size: 90px;
+            padding: 10px 40px;
+            margin-top: 50px;
+        }
+
+        .hero-subtitle {
+            display: inline-block;
+            background: white;
+            font-size: 55px;
+            padding: 10px 40px;
+            margin-top: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Start Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--Navbar-->
+    <!--imagen-->
+    <header class="hero-section text-center">
+        <div class="w-100 pt-5">
+            <h1 class="hero-title">One Page Wonder</h1>
+            <br>
+            <h2 class="hero-subtitle">Will Knock Your Socks Off</h2>
+        </div>
+    </header>
+    <!--imagen-->
+
+<section class="container py-5 border-top">
+  <div class="row align-items-center">
+    
+    <div class="col-md-7">
+      <h2 class="fw-bold">
+        This First Heading <span class="text-secondary">Will Catch Your Eye</span>
+      </h2>
+      <p>
+        Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis
+        euismod semper. Praesent commodo cursus magna, vel scelerisque nisl consectetur.
+        Fusce dapibus, tellus ac cursus commodo.
+      </p>
+    </div>
+
+    <div class="col-md-5 text-center">
+      <img
+        src="https://www.shutterstock.com/image-vector/beirut-lebanon-february-21-2023-600nw-2265041595.jpg"
+        class="rounded-circle circle-img"
+        alt="Imagen"
+      >
+    </div>
+
+  </div>
+</section>
+
+<section class="container py-5 border-top">
+  <div class="row align-items-center">
+    
+    <div class="col-md-5 text-center">
+      <img
+        src="https://cdnb.artstation.com/p/assets/images/images/006/910/067/large/cadu-loureiro-4.jpg?1502194755"
+        class="rounded-circle circle-img"
+        alt="Imagen"
+      >
+    </div>
+    
+    <div class="col-md-7">
+      <h2 class="fw-bold">
+        The Second Heading <span class="text-secondary">Is Pretty Cool Too.</span>
+      </h2>
+      <p>
+        Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis
+        euismod semper. Praesent commodo cursus magna, vel scelerisque nisl consectetur.
+        Fusce dapibus, tellus ac cursus commodo.
+      </p>
+    </div>
+
+    </div>
+</section>
+
+
+    <!--profolio-->
+    <div class="container text-center border-top" style="padding-top: 4rem; margin-bottom: 4rem;" >
+        <div class="row">
+            <h3 class="text-start"><strong>Profolio</strong>
+            </h3>
+            <p class="text-start fs-5">
+                Ut est justo, aliquet at libero ac, euismod volutpat elit. Suspendisse vulputate auctor sapien
+                pellentesque lacinia. Sed sodales libero velit, sed eleifend lectus faucibus ac. Curabitur ut nisi
+                dignissim, ullamcorper arcu ac, eleifend lectus. Maecenas nec finibus sapien.
+            </p>
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 100%;">
+                    <img src="https://www.crabiotta.com/wp-content/uploads/2017/06/700x400-ph.jpg" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <p class="card-text">
+                        <h5 class="text-start text-primary">Project Name</h5>
+                        <p class="text-start">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vulputate
+                            lobortis efficitur.</p>
+                        </p>
                     </div>
                 </div>
             </div>
-
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 100%;">
+                    <img src="https://www.crabiotta.com/wp-content/uploads/2017/06/700x400-ph.jpg" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <p class="card-text">
+                        <h5 class="text-start text-primary">Project Name</h5>
+                        <p class="text-start">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vulputate
+                            lobortis efficitur.</p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 100%;">
+                    <img src="https://www.crabiotta.com/wp-content/uploads/2017/06/700x400-ph.jpg" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <p class="card-text">
+                        <h5 class="text-start text-primary">Project Name</h5>
+                        <p class="text-start">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vulputate
+                            lobortis efficitur.</p>
+                        </p>
+                    </div>
+                </div>
+            </div>
         </div>
+    </div>
+    <!--profolio-->
+    <!--Contact-->
+    <div class="container text-center border-top" style="padding-top: 4rem;">
+        <div class="row">
+            <h3 class="text-start"><strong>Contact</strong>
+            </h3>
+            <p class="text-start fs-5">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam volutpat libero sit amet ipsum luctus,
+                faucibus vestibulum mauris laoreet. Integer mollis tempor justo. Class aptent taciti sociosqu ad litora
+                torquent per conubia nostra, per inceptos himenaeos.
+        </div>
+        <div class="row border email d-flex justify-content-center" style="width: 50rem; margin-left: 20%; padding-top: 10px; padding-left: 3rem; padding-bottom: 20px; background-color: rgb(232, 232, 232);">
+            <div class="mb-3 row">
+                <label for="staticEmail" class="col-sm-12 col-md-2 col-lg-2 col-form-label" style="font-size: smaller;"><strong>Your E-mail</strong></label>
+                <div class="col-sm-12 col-md-10 col-lg-10">
+                    <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Your email">
+                </div>
+            </div>
+            <div class="mb-3 row">
+                <label for="exampleFormControlTextarea1" class="col-sm-12 col-md-2 col-lg-2 form-label" style="font-size: smaller;"><strong>Your
+                    message</strong></label>
+                <div class="col-sm-12 col-md-10 col-lg-10">
+                    <textarea class="form-control" id="exampleFormControlTextarea1"
+                        placeholder="PLease enter your message here..." rows="3"></textarea>
+                </div>
+            </div>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                <button type="button" class="btn btn-primary">Submit</button>
+            </div>
+        </div>
+        <div class="row">
+            <p class="text-start" style="margin-top: 3rem;">
+                Copyright <i class="fa-regular fa-copyright"></i> Your website 2014
+            </p>
+        </div>
+    </div>
+    <!--Contact-->
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+        crossorigin="anonymous"></script>
 
-    </body>
+</body>
+
 </html>
